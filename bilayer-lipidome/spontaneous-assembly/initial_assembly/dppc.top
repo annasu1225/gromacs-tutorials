@@ -1,0 +1,14 @@
+#include "martini_v3.0.0.itp" ; the particle definitions should be included first
+#include "martini_v3.0.0_ffbonded_v2.itp" ; the general lipid bonded definitions should be included before the specific lipid topologies
+#include "martini_v3.0.0_phospholipids_PC_v2.itp" ; include here the remaining relevant .itps defining the molecules to use
+#include "martini_v3.0.0_solvents_v1.itp"
+
+[ system ]
+; This title is arbitrary (but something descriptive helps)
+DSPC BILAYER SELF-ASSEMBLY
+
+[ molecules ]
+; Molecule types and their numbers are written in the order
+; they appear in the structure file
+DPPC 128
+W    768

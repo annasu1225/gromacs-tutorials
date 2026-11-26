@@ -1,2 +1,6 @@
 /charmm36-feb2026_cgenff-5.0.ff
 *.log*
+*.xtc*
+*.edr.*
+*.tpr.*
+/bilayer-lipidome/spontaneous-assembly/initial_assembly/dppc-md.pdb
