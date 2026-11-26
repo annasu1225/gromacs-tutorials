@@ -2,5 +2,5 @@
 *.log*
 *.xtc*
 *.edr.*
-*.tpr.*
+*.tpr
 /bilayer-lipidome/spontaneous-assembly/initial_assembly/dppc-md.pdb
